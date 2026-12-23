@@ -1,0 +1,21 @@
+{
+  "mqtt_host": "localhost",
+  "mqtt_port": 1883,
+  "mqtt_username": "",
+  "mqtt_password": "",
+  "mqtt_client_id": "decision-layer",
+  "topic_root": "lab",
+  "db_path": "lab.db",
+  "presence_debounce_seconds": 5.0,
+  "night_start": "22:00",
+  "night_end": "06:00",
+  "light_watts": 12.0,
+  "outlet_watts": 100.0,
+  "system_state_interval_seconds": 10.0,
+  "node_offline_timeout_seconds": 60.0,
+  "device_nodes": {
+    "light": [],
+    "outlet": []
+  },
+  "log_level": "INFO"
+}
